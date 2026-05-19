@@ -1,0 +1,5 @@
+num = (10, 20, 30, 40)
+print(num)
+print(num[0])
+print(num[-1])
+print(len(num))

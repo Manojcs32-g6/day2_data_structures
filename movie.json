@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Interstellar",
+        "rating": 8.6,
+        "views": 1500000,
+        "genre": "Sci-Fi"
+    },
+    {
+        "title": "Bahubali",
+        "rating": 8.1,
+        "views": 2500000,
+        "genre": "Action"
+    },
+    {
+        "title": "Inception",
+        "rating": 8.8,
+        "views": 3000000,
+        "genre": "Sci-Fi"
+    },
+    {
+        "title": "KGF",
+        "rating": 8.4,
+        "views": 2000000,
+        "genre": "Action"
+    }
+]
